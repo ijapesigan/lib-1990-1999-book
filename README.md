@@ -1,7 +1,7 @@
 lib-1990-1999-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:08:54
+2026-12-06 03:18:11
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -17,12 +17,30 @@ Ivan Jacob Agaloos Pesigan
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" data-line-spacing="2">
 
+<div id="ref-AmericanEducationalResearchAssociation-AmericanPsychologicalAssociation-NationalCouncilonMeasurementinEducation-1999"
+class="csl-entry">
+
+American Educational Research Association, American Psychological
+Association, & National Council on Measurement in Education. (1999).
+*Standards for educational and psychological testing*. American
+Educational Research Association.
+
+</div>
+
 <div id="ref-Arbuckle-1996" class="csl-entry">
 
 Arbuckle, J. L. (1996). Full information estimation in the presence of
 incomplete data. In G. A. Marcoulides & R. E. Schumacker (Eds.),
 *Advanced structural equation modeling: Issues and techniques* (pp.
 243–277). Lawrence Erlbaum Associates.
+
+</div>
+
+<div id="ref-Arminger-Clogg-Sobel-1995" class="csl-entry">
+
+Arminger, G., Clogg, C. C., & Sobel, M. E. (Eds.). (1995). *Handbook of
+statistical modeling for the social and behavioral sciences*. Springer
+US. <https://doi.org/10.1007/978-1-4899-1292-3>
 
 </div>
 
@@ -39,6 +57,13 @@ Collins, L. M., & Horn, J. L. (Eds.). (1991). *Best methods for the
 analysis of change: Recent advances, unanswered questions, future
 directions*. American Psychological Association.
 <https://doi.org/10.1037/10099-000>
+
+</div>
+
+<div id="ref-Cramer-1999" class="csl-entry">
+
+Cramér, H. (1999). *Mathematical methods of statistics*. Princeton
+University Press. (Original work published 1946)
 
 </div>
 
@@ -64,10 +89,24 @@ bootstrap*. Chapman & Hall. <https://doi.org/10.1201/9780429246593>
 
 </div>
 
+<div id="ref-Ferguson-1996" class="csl-entry">
+
+Ferguson, T. S. (1996). *A course in large sample theory*. Springer US.
+<https://doi.org/10.1007/978-1-4899-4549-5>
+
+</div>
+
 <div id="ref-Finkel-1995" class="csl-entry">
 
 Finkel, S. E. (1995). *Causal analysis with panel data*. Sage.
 <https://doi.org/10.4135/9781412983594>
+
+</div>
+
+<div id="ref-Goldberger-1991" class="csl-entry">
+
+Goldberger, A. S. (1991). *A course in econometrics*. Harvard University
+Press.
 
 </div>
 
@@ -78,6 +117,13 @@ indirect effects assuming time lags really matter. In L. M. Collins & J.
 L. Horn (Eds.), *Best methods for the analysis of change: Recent
 advances, unanswered questions, future directions* (pp. 243–259).
 American Psychological Association. <https://doi.org/10.1037/10099-015>
+
+</div>
+
+<div id="ref-Hall-1992" class="csl-entry">
+
+Hall, P. (1992). *The bootstrap and Edgeworth expansion*. Springer New
+York. <https://doi.org/10.1007/978-1-4612-4384-7>
 
 </div>
 
@@ -93,6 +139,13 @@ Press. <https://doi.org/10.1515/9780691218632>
 Harvey, A. C. (1990). *Forecasting, structural time series models and
 the Kalman filter*. Cambridge University Press.
 <https://doi.org/10.1017/cbo9781107049994>
+
+</div>
+
+<div id="ref-Johnston-DiNardo-1997" class="csl-entry">
+
+Johnston, J., & DiNardo, J. (1997). *Econometric methods* (4th ed.).
+McGraw-Hill.
 
 </div>
 
@@ -112,6 +165,23 @@ The MIT Press. <https://doi.org/10.7551/mitpress/6444.001.0001>
 
 </div>
 
+<div id="ref-Lee-Poon-Bentler-1994" class="csl-entry">
+
+Lee, S.-Y., Poon, W.-Y., & Bentler, P. M. (1994). Covariance and
+correlation structure analyses with continuous and polytomous variables.
+In *Institute of mathematical statistics lecture notes - monograph
+series* (pp. 347–358). Institute of Mathematical Statistics.
+<https://doi.org/10.1214/lnms/1215463807>
+
+</div>
+
+<div id="ref-Lehmann-1999" class="csl-entry">
+
+Lehmann, E. L. (Ed.). (1999). *Elements of large-sample theory*.
+Springer-Verlag. <https://doi.org/10.1007/b98855>
+
+</div>
+
 <div id="ref-Nesselroade-1991" class="csl-entry">
 
 Nesselroade, J. R. (1991). The warp and the woof of the developmental
@@ -126,6 +196,28 @@ Wohlwill* (pp. 213–240). Lawrence Erlbaum Associates, Inc.
 Ollendick, T. H., & Prinz, R. J. (Eds.). (1996). *Advances in clinical
 child psychology: Volume 18*. Springer US.
 <https://doi.org/10.1007/978-1-4613-0323-7>
+
+</div>
+
+<div id="ref-Pedhazur-1997" class="csl-entry">
+
+Pedhazur, E. J. (1997). *Multiple regression in behavioral research:
+Explanation and prediction* (3rd ed.). Harcourt Brace College
+Publishers.
+
+</div>
+
+<div id="ref-Quinlan-1993" class="csl-entry">
+
+Quinlan, J. R. (1993). *C4.5: Programs for machine learning*. Morgan
+Kaufmann.
+
+</div>
+
+<div id="ref-Rao-Chakraborty-1991" class="csl-entry">
+
+Rao, C. R., & Chakraborty, R. (Eds.). (1991). *Statistical methods in
+biological and medical sciences* (Vol. 8). North-Holland.
 
 </div>
 
@@ -163,11 +255,34 @@ Chapman; Hall/CRC.
 
 </div>
 
+<div id="ref-Shao-Tu-1995" class="csl-entry">
+
+Shao, J., & Tu, D. (1995). *The jackknife and bootstrap*. Springer New
+York. <https://doi.org/10.1007/978-1-4612-0795-5>
+
+</div>
+
+<div id="ref-White-1994" class="csl-entry">
+
+White, H. (1994). *Estimation, inference and specification analysis*.
+Cambridge University Press. <https://doi.org/10.1017/ccol0521252806>
+
+</div>
+
 <div id="ref-Wills-Filer-1996" class="csl-entry">
 
 Wills, T. A., & Filer, M. (1996). Stress-coping model of adolescent
 substance use. In *Advances in clinical child psychology* (pp. 91–132).
 Springer US. <https://doi.org/10.1007/978-1-4613-0323-7_3>
+
+</div>
+
+<div id="ref-Yung-Bentler-1996" class="csl-entry">
+
+Yung, Y.-F., & Bentler, P. M. (1996). Bootstrapping techniques in
+analysis of mean and covariance structures. In G. A. Marcoulides & R. E.
+Schumacker (Eds.), *Advanced structural equation modeling: Issues and
+techniques* (pp. 195–226). Lawrence Erlbaum Associates.
 
 </div>
 
