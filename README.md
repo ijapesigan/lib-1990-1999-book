@@ -1,7 +1,7 @@
 lib-1990-1999-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-18 00:23:54
+2026-12-27 05:01:09
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -79,6 +79,15 @@ econometrics*. Oxford University Press.
 Davison, A. C., & Hinkley, D. V. (1997). *Bootstrap methods and their
 application*. Cambridge University Press.
 <https://doi.org/10.1017/CBO9780511802843>
+
+</div>
+
+<div id="ref-Dennis-Schnabel-1996" class="csl-entry">
+
+Dennis, J. E., Jr., & Schnabel, R. B. (1996). *Numerical methods for
+unconstrained optimization and nonlinear equations*. Society for
+Industrial; Applied Mathematics.
+<https://doi.org/10.1137/1.9781611971200>
 
 </div>
 
